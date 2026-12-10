@@ -703,14 +703,13 @@
     <!-- show the manage desktops section in the client-list-(combined-)menu -->
   </menu>
   <applications>
-    <application title="Azura Desktop" type="normal">
-      <skip_taskbar>true</skip_taskbar>
-      <shading>false</shading>
-      <stick>false</stick>
+    <application class="azura_desktop">
       <layer>below</layer>
+      <focus>no</focus>
+      <decor>no</decor>
       <!-- This sends the window to the bottom layer -->
     </application>
-    <application class="azuos-dock">
+    <application title="Azura Dock">
       <layer>above</layer>
       <maximized>no</maximized>
     </application>

@@ -1,3 +1,3 @@
 #!/bin/bash
 
-exec /usr/bin/azura-session-x11.sh
+exec /usr/share/azuos/azuos-setup

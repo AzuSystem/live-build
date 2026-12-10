@@ -7,13 +7,11 @@ kwalletd6 &
 
 feh --bg-scale '/usr/share/azuos-wallpapers/white concrete pillars on water.jpg'
 
-cd /usr/share/azuos/dock
-
 /usr/share/azuos/dock/azura-dock &
-cd /usr/share/azuos/desktop
-# python /home/mt/Documents/azuos-desktop/desktop.py &
-/usr/share/azuos/desktop/azura_desktop &
+# qml6 ~/Documents/azuos/azura-dock/src/qml/layouts/dock/undocked-horizontal.qml &
 
-kitty / &
+/usr/share/azuos/desktop/azura-desktop &
+
 picom &
-openbox
+exec openbox
+
